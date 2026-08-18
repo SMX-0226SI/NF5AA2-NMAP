@@ -84,7 +84,7 @@ Netdiscover mostrarà una llista d'equips detectats amb la seva adreça IP, adre
 
 #### Nmap
 
-Podeu usar `nmap`o instal·lar `zenmap` si preferiu una interfície gràfica. Als enllaços teniu una guia de com fer aquesta instal·lació.
+Podeu usar `nmap`o `zenmap` si preferiu una interfície gràfica. Als enllaços teniu una guia de com fer aquesta instal·lació.
 
 A diferència de `netdiscover`, `nmap` permet fer exploracions més detallades i específiques, com ara descobrir quins serveis estan actius en els equips detectats, quines versions d'aquests serveis s'estan executant i quins sistemes operatius estan utilitzant. Això implica que té moltes opcions i paràmetres a configurar.
 
@@ -116,5 +116,3 @@ nmap -sVO 192.168.2.0/24
 2. [Guía de referencia Nmap](https://nmap.org/man/es/)
 
 3. [Cyber Zaintza. Nmap Cheat Sheet](https://ciberseguridad.euskadi.eus/contenidos/enlace/cyb_cheatsheet_3/es_def/adjuntos/CheatSheet_Nmap.pdf)
-
-4. [#NetworkScanning. How to install Zenmap on Linux (YouTube)](https://youtu.be/f7Vamva-OpY?si=wspz2vH5w2DsZaAK)
